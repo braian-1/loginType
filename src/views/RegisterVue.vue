@@ -61,7 +61,7 @@ const handleRegister = async () => {
   loading.value = false
 
   if (user) {
-    router.push('/dashboard') // o /admin según rol
+    router.push('/login') // o /admin según rol
   } else {
     error.value = 'Error al registrar el usuario'
   }
@@ -87,6 +87,7 @@ button {
   width: 100%;
   padding: .7rem;
   cursor: pointer;
+  border-radius: 15px;
 }
 
 p {
